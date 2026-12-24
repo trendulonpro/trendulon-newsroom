@@ -1,0 +1,115 @@
+[
+  {
+    "name": "Owner signs in and runs a scan",
+    "sanity": true,
+    "viewport": "desktop",
+    "covers": [
+      "owner sign-in",
+      "access check /api/me",
+      "scan pipeline /api/scans",
+      "source seeding /api/sources",
+      "latest scan status /api/scans/latest",
+      "stories listing /api/stories"
+    ],
+    "description": "Verifies the owner can enter the newsroom and a scan reports honest per-source results.",
+    "steps": [
+      "Open the app and click Enter the newsroom, then sign in as the owner",
+      "Click the Scan button on the dashboard",
+      "Wait for the scan to finish"
+    ],
+    "expected": "A last scan summary line and a sources responded line are visible, and the page does not crash even if some sources fail."
+  },
+  {
+    "name": "Owner adds, tests and edits a source",
+    "viewport": "desktop",
+    "covers": [
+      "source management /api/sources",
+      "source URL validation",
+      "source test /api/sources/:id/test",
+      "persistence after reload"
+    ],
+    "description": "Verifies source validation, creation, testing and durable storage.",
+    "setup": [
+      "Sign in as the owner"
+    ],
+    "steps": [
+      "Open Sources from the sidebar",
+      "Click Add source, enter name Local Test and URL http://localhost/feed.xml, then Save source",
+      "Change the URL to https://feeds.bbci.co.uk/news/world/rss.xml and Save source again",
+      "Click Test connection on Local Test",
+      "Refresh the page and open Sources"
+    ],
+    "expected": "The localhost URL is rejected with an error, the valid source is created, a test result with a status appears, and Local Test is still listed after refresh."
+  },
+  {
+    "name": "Owner toggles automation and reviews published content",
+    "viewport": "desktop",
+    "covers": [
+      "schedule /api/schedule",
+      "search status /api/integrations/search-status",
+      "honest Gmail status",
+      "publications list /api/publications",
+      "learning summary /api/learning",
+      "publication rules",
+      "performance summary"
+    ],
+    "description": "Verifies automation can be enabled and disabled and publication/performance pages show honest empty states.",
+    "setup": [
+      "Sign in as the owner"
+    ],
+    "steps": [
+      "Open Automation from the sidebar",
+      "Click Turn automatic scanning on",
+      "Refresh the page and open Automation",
+      "Click Turn automatic scanning off",
+      "Open Published Content and then Performance from the sidebar"
+    ],
+    "expected": "Automation stays on after refresh and turns off when requested; Gmail status is honest; Published Content and Performance show empty/zero states without invented figures."
+  },
+  {
+    "name": "Owner generates a concise conversational short-form script",
+    "viewport": "desktop",
+    "covers": [
+      "verified claim ledger gate /api/stories/:id/scripts",
+      "80–110 word default short-form target",
+      "conversational narration and adaptable hook",
+      "evidence-led mid-script retention reset",
+      "story-plan order survives draft, critic and final editor passes",
+      "stage-by-stage workflow that stops with a clear research-readiness message when the ledger lacks required evidence",
+      "semantic repetition cleanup",
+      "final script quality score and fact-check notes"
+    ],
+    "description": "Verifies a researched story can produce a concise, conversational script grounded in the claim ledger.",
+    "setup": [
+      "Sign in as the owner",
+      "Open a story with completed research and a current verified claim ledger containing at least three usable claims"
+    ],
+    "steps": [
+      "Open Scripts for the researched story",
+      "Leave the default platform as TikTok and the default length selected",
+      "Click Generate script",
+      "Wait for the script and quality score to appear"
+    ],
+    "expected": "A script is generated from the claim ledger, targets 80–110 spoken words for the default length unless essential context requires more, uses a story-specific conversational hook, preserves the planned story-specific order rather than defaulting to the research timeline, pays off any middle reset immediately with new evidence, does not invent a reset when none is supported, stops with a clear research-readiness message listing exactly what is missing when the ledger is insufficient, avoids repeated facts, and shows its quality score and fact-check notes."
+  },
+  {
+    "name": "Mobile drawer reaches the newsroom sections",
+    "viewport": "mobile",
+    "covers": [
+      "mobile navigation drawer",
+      "research list /api/research",
+      "script list /api/scripts",
+      "mobile section navigation"
+    ],
+    "description": "Verifies the mobile menu opens the research, script and automation sections without horizontal overflow.",
+    "setup": [
+      "Sign in as the owner"
+    ],
+    "steps": [
+      "Tap the menu button and tap Deep Research",
+      "Tap the menu button and tap Scripts",
+      "Tap the menu button and tap Automation"
+    ],
+    "expected": "Each page opens from the drawer with its heading visible and no sideways scrolling."
+  }
+]

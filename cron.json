@@ -1,0 +1,1 @@
+[{"name": "hourly-scan", "cron": "0 * * * *", "handler": "scheduledScan", "timezone": "UTC", "payload": {"windowHours": 3}}, {"name": "background-runner", "cron": "*/5 * * * *", "handler": "bgWorker", "timezone": "UTC"}]

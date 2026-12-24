@@ -27,7 +27,7 @@ live updates, schedules), Cloudflare Pages (site). No paid services.
 
 ## Tasks
 ### 1. Copy the source
-- [ ] 1.1 Root files: appdeploy.auth-login.json, cron.json, index.html,
+- [x] 1.1 Root files: appdeploy.auth-login.json, cron.json, index.html,
       package.json, postcss.config.js, tailwind.config.js, tsconfig.json,
       vite.config.ts, tests/tests.json
 - [ ] 1.2 backend/index.ts (over 2000 lines; chunks)
@@ -65,3 +65,4 @@ live updates, schedules), Cloudflare Pages (site). No paid services.
 
 ## Log
 - 2026-12-24: plan created. No source copied yet.
+- 2026-12-24: 1.1 done. 9 root files copied from production v100; line counts match.

@@ -1,0 +1,14 @@
+{
+  "headline": "Private newsroom",
+  "methods": ["google", "email"],
+  "style": {
+    "accentColor": "#FF6500",
+    "backgroundColor": "#080808",
+    "borderRadius": 12,
+    "fontFamily": "Inter, system-ui, sans-serif",
+    "mode": "dark",
+    "panelColor": "#101010",
+    "textColor": "#F5F5F5"
+  },
+  "subtitle": "Trendulon editorial intelligence platform. Sign in to continue."
+}
