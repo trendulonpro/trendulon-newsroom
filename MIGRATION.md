@@ -30,7 +30,7 @@ live updates, schedules), Cloudflare Pages (site). No paid services.
 - [x] 1.1 Root files: appdeploy.auth-login.json, cron.json, index.html,
       package.json, postcss.config.js, tailwind.config.js, tsconfig.json,
       vite.config.ts, tests/tests.json
-- [ ] 1.2 backend/index.ts (over 2000 lines; chunks)
+- [x] 1.2 backend/index.ts (over 2000 lines; chunks)
 - [ ] 1.3 backend/part2.ts
 - [ ] 1.4 backend/part3.ts
 - [ ] 1.5 backend/part4.ts
@@ -66,3 +66,4 @@ live updates, schedules), Cloudflare Pages (site). No paid services.
 ## Log
 - 2026-12-24: plan created. No source copied yet.
 - 2026-12-24: 1.1 done. 9 root files copied from production v100; line counts match.
+- 2026-12-25: 1.2 done. backend/index.ts joined from 5 owner-supplied parts plus lines 2001 onward from production v100. Declaration line numbers and non-blank character count (41962) match AppDeploy.
