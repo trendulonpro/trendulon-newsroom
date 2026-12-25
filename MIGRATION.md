@@ -32,7 +32,7 @@ live updates, schedules), Cloudflare Pages (site). No paid services.
       vite.config.ts, tests/tests.json
 - [x] 1.2 backend/index.ts (over 2000 lines; chunks)
 - [x] 1.3 backend/part2.ts
-- [ ] 1.4 backend/part3.ts
+- [x] 1.4 backend/part3.ts
 - [ ] 1.5 backend/part4.ts
 - [ ] 1.6 backend/scriptlab.ts
 - [ ] 1.7 backend/bg.ts, realtime.ts, realtime-subscribers.ts
@@ -68,3 +68,4 @@ live updates, schedules), Cloudflare Pages (site). No paid services.
 - 2026-12-24: 1.1 done. 9 root files copied from production v100; line counts match.
 - 2026-12-25: 1.2 done. backend/index.ts joined from 5 owner-supplied parts plus lines 2001 onward from production v100. Declaration line numbers and non-blank character count (41962) match AppDeploy.
 - 2026-12-25: 1.3 done. backend/part2.ts supplied by owner as ZIP from production v100; non-blank character count (38401) matches AppDeploy.
+- 2026-12-25: 1.4 done. backend/part3.ts supplied by owner as ZIP from production v100; non-blank character count (40757) matches AppDeploy.
